@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Joyeux Anniversaire Papa ! 🎂</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Stars -->
+<div class="stars" id="stars"></div>
+
+<!-- Confetti -->
+<div class="confetti-wrap" id="confetti"></div>
+
+<!-- Balloons -->
+<div class="balloons-wrap" id="balloons"></div>
+
+<!-- Page content -->
+<div class="page">
+
+  <div class="header">
+    <h1>Joyeux Anniversaire</h1>
+    <div class="subtitle">✨ Papa ✨</div>
+    <div class="age-badge">🎉 46 ans aujourd'hui ! 🎉</div>
+  </div>
+
+  <div class="number-display">46</div>
+
+  <div class="cake-section">
+    <div class="glow-ring"></div>
+    <div class="cake-wrap">
+      <!-- SVG Cake -->
+      <svg class="cake" viewBox="0 0 320 280" xmlns="http://www.w3.org/2000/svg">
+        <!-- Plate -->
+        <ellipse cx="160" cy="258" rx="130" ry="12" fill="#b08060" opacity=".35"/>
+
+        <!-- Cake bottom tier -->
+        <rect x="40" y="190" width="240" height="70" rx="10" fill="#f4a0c8"/>
+        <rect x="40" y="190" width="240" height="18" rx="4" fill="#f7bcd5"/>
+        <!-- stripes -->
+        <rect x="40" y="208" width="240" height="4" fill="rgba(255,255,255,.3)"/>
+        <!-- decorative dots bottom -->
+        <circle cx="80"  cy="225" r="6" fill="white" opacity=".7"/>
+        <circle cx="120" cy="235" r="5" fill="#ffd700" opacity=".8"/>
+        <circle cx="160" cy="225" r="6" fill="white" opacity=".7"/>
+        <circle cx="200" cy="235" r="5" fill="#ffd700" opacity=".8"/>
+        <circle cx="240" cy="225" r="6" fill="white" opacity=".7"/>
+
+        <!-- Cake middle tier -->
+        <rect x="65" y="125" width="190" height="68" rx="10" fill="#a78bfa"/>
+        <rect x="65" y="125" width="190" height="16" rx="4" fill="#c4b5fd"/>
+        <rect x="65" y="141" width="190" height="4" fill="rgba(255,255,255,.3)"/>
+        <circle cx="110" cy="158" r="5"  fill="#ffd700" opacity=".85"/>
+        <circle cx="145" cy="168" r="4"  fill="white"   opacity=".75"/>
+        <circle cx="180" cy="158" r="5"  fill="#ffd700" opacity=".85"/>
+        <circle cx="215" cy="168" r="4"  fill="white"   opacity=".75"/>
+
+        <!-- Cake top tier -->
+        <rect x="95" y="68" width="130" height="60" rx="10" fill="#fb923c"/>
+        <rect x="95" y="68" width="130" height="15" rx="4" fill="#fca967"/>
+        <rect x="95" y="83" width="130" height="4"  fill="rgba(255,255,255,.3)"/>
+        <circle cx="130" cy="100" r="5" fill="white"   opacity=".7"/>
+        <circle cx="160" cy="108" r="4" fill="#a78bfa" opacity=".85"/>
+        <circle cx="190" cy="100" r="5" fill="white"   opacity=".7"/>
+
+        <!-- Frosting drips top -->
+        <path d="M95 76 Q105 58 115 72 Q125 55 135 70 Q145 53 155 68 Q165 53 175 68 Q185 55 195 70 Q205 58 215 72 Q225 60 225 76" fill="white" opacity=".75"/>
+
+        <!-- Frosting drips middle -->
+        <path d="M65 133 Q78 116 92 130 Q105 113 119 128 Q132 111 146 126 Q159 111 173 126 Q186 113 200 128 Q213 115 227 130 Q240 116 255 133" fill="white" opacity=".7"/>
+
+        <!-- Candles -->
+        <!-- candle 1 -->
+        <rect x="121" y="44" width="10" height="26" rx="3" fill="#fde68a"/>
+        <rect x="123" y="44" width="4"  height="26" rx="2" fill="#fbbf24" opacity=".5"/>
+        <ellipse class="flame" cx="126" cy="42" rx="5" ry="8" fill="#ff8c00"/>
+        <ellipse class="flame" cx="126" cy="40" rx="3" ry="5" fill="#ffd700"/>
+
+        <!-- candle 2 -->
+        <rect x="153" y="40" width="10" height="30" rx="3" fill="#d9f99d"/>
+        <rect x="155" y="40" width="4"  height="30" rx="2" fill="#86efac" opacity=".5"/>
+        <ellipse class="flame2" cx="158" cy="38" rx="5" ry="8" fill="#ff8c00"/>
+        <ellipse class="flame2" cx="158" cy="36" rx="3" ry="5" fill="#ffd700"/>
+
+        <!-- candle 3 -->
+        <rect x="185" y="44" width="10" height="26" rx="3" fill="#f9a8d4"/>
+        <rect x="187" y="44" width="4"  height="26" rx="2" fill="#ec4899" opacity=".4"/>
+        <ellipse class="flame3" cx="190" cy="42" rx="5" ry="8" fill="#ff8c00"/>
+        <ellipse class="flame3" cx="190" cy="40" rx="3" ry="5" fill="#ffd700"/>
+
+        <!-- "46" on cake -->
+        <text x="160" y="108" text-anchor="middle" font-family="Pacifico, cursive" font-size="18" fill="white" opacity=".95" letter-spacing="1">46 !</text>
+      </svg>
+    </div>
+  </div>
+
+  <!-- Gifts -->
+  <div class="gifts-row">
+    <div class="gift-box" style="background:linear-gradient(135deg,#ff6eb4,#a855f7)" onclick="burst(event,'🎁')"><span class="gift-inner">🎁</span></div>
+    <div class="gift-box" style="background:linear-gradient(135deg,#ffd700,#ff8c00)" onclick="burst(event,'🎊')"><span class="gift-inner">🎊</span></div>
+    <div class="gift-box" style="background:linear-gradient(135deg,#60b4ff,#2dd4bf)" onclick="burst(event,'🎈')"><span class="gift-inner">🎈</span></div>
+    <div class="gift-box" style="background:linear-gradient(135deg,#4ade80,#60b4ff)" onclick="burst(event,'⭐')"><span class="gift-inner">⭐</span></div>
+  </div>
+
+  <!-- Message card -->
+  <div class="card">
+    <p>Même si je ne suis pas là aujourd'hui, je te souhaite un <span>magnifique anniversaire</span> 🎂</p>
+    <br>
+    <p style="font-size:.95rem; color:rgba(255,255,255,.6)">Fais un vœu et souffle tes bougies ! 🕯️</p>
+    <button class="btn-party" onclick="superParty()">🎆 Lancer la fête ! 🎆</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
